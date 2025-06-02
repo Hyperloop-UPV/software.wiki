@@ -12,7 +12,7 @@ Keep in mind that you have to set up a static address for your computer which is
 
 Here, type in the password. By default it's *password*.
 
-Now, it will prompt you to set a new password. In our case we use *Hyperpass2025!*
+Now, it will prompt you to set a new password.
 
 ## 3. Setting up the IP address
 
