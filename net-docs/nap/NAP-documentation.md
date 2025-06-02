@@ -23,7 +23,7 @@ Download WinBox from the [official page](https://mikrotik.com/download) and open
 
 ![nap0](https://github.com/HyperloopUPV-H8/software/wiki/net-docs/nap/img/nap0.png)
 
-First, on the *System* section you can select *Identity* and *Password* to change the NAP's name and it's password. In our case the password is ***Hyperpass.***
+First, on the *System* section you can select *Identity* and *Password* to change the NAP's name and it's password.
 
 ![nap1](https://github.com/HyperloopUPV-H8/software/wiki/net-docs/nap/img/nap1.png)
 ## 2. Configuring the NAP
@@ -41,7 +41,7 @@ Head to *Wireless -> Wireless*. Here you should see the *wlan1* interface, which
 
 Before setting up the interface we need to create the security profile that they will use that to communicate with each other.
 
-Stay on the *Wireless* section and click on the *Security Profile* screen then click *New*. You can give a name for the profile, we will just call it HyperNAP. Then, select mode *dynamic keys*, enable *WPA2 PSK*, and you can fill the password that the NAPs will use to connect with each other on *WPA2 Pre-Shared Key*. It's important that all NAPs have the same security profile. We will use ***Hyperpass.*** for the password.
+Stay on the *Wireless* section and click on the *Security Profile* screen then click *New*. You can give a name for the profile, we will just call it HyperNAP. Then, select mode *dynamic keys*, enable *WPA2 PSK*, and you can fill the password that the NAPs will use to connect with each other on *WPA2 Pre-Shared Key*. It's important that all NAPs have the same security profile.
 
 Click *OK* to confirm the changes.
 
