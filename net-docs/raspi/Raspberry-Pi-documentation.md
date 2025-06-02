@@ -45,10 +45,6 @@ Here, select *Raspberry Pi 4* and for OS we are going to use *Raspberry Pi OS Le
 Now press *Next* and select *Edit settings*.
 Enable the username and password and set them up as desired. Then enable SSH on the *Services* window. Finally disable *Enable telemetry* on the *options* window.
 
-In our case our credentials are:
--  Username: HyperloopUPV
--  Password: Hyperpass.
-
 
 ![flash1](https://github.com/HyperloopUPV-H8/software/wiki/net-docs/raspi/img/flash1.jpeg)
 
