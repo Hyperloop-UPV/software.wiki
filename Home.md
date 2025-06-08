@@ -13,7 +13,6 @@
 
 The **Hyperloop UPV Control Station** is a cutting-edge, real-time monitoring and control system designed for safe and efficient operation of hyperloop pods. This wiki provides comprehensive documentation for developers, operators, network engineers, and contributors.
 
-<<<<<<< HEAD
 ### System Overview
 - **Backend**: High-performance Go server for real-time data processing
 - **Frontend**: Modern React/TypeScript applications for monitoring and control
