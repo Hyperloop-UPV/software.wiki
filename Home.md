@@ -46,6 +46,14 @@ Technical documentation for system understanding
 - **[[Database Design|Database-Design]]** - Data storage and management
 - **[[API Documentation|API-Documentation]]** - REST and WebSocket APIs
 
+### 📡 **Communication Protocols**
+Complete protocol specifications and technical details
+- **[[Communication Protocols|Communication-Protocols]]** - Protocol overview and architecture
+- **[[Binary Protocol Specification|Binary-Protocol-Specification]]** - Vehicle ↔ Backend wire protocol
+- **[[WebSocket API Specification|WebSocket-API-Specification]]** - Backend ↔ Frontend communication
+- **[[Message Structure Reference|Message-Structure-Reference]]** - Complete data format documentation
+- **[[ADJ Configuration Format|ADJ-Configuration-Format]]** - Board and measurement definitions
+
 ### 📡 **Network Infrastructure**
 Network setup and configuration guides
 - **[[Network Overview|Network-Overview]]** - Complete network architecture
@@ -98,10 +106,16 @@ Quality assurance and testing procedures
 2. Review **[[System Architecture|System-Architecture]]**
 3. Follow **[[Contributing Guide|Contributing-Guide]]**
 
+### 🔧 **Protocol Engineer?**
+1. Study **[[Communication Protocols|Communication-Protocols]]**
+2. Review **[[Binary Protocol Specification|Binary-Protocol-Specification]]**
+3. Understand **[[ADJ Configuration Format|ADJ-Configuration-Format]]**
+
 ### 🔌 **Network Engineer?**
 1. Study **[[Network Overview|Network-Overview]]**
-2. Configure **[[NAP Configuration|NAP-Configuration]]**
-3. Set up **[[Raspberry Pi Router|Raspberry-Pi-Router]]**
+2. Review **[[Communication Protocols|Communication-Protocols]]**
+3. Configure **[[NAP Configuration|NAP-Configuration]]**
+4. Set up **[[Raspberry Pi Router|Raspberry-Pi-Router]]**
 
 ### 🎛️ **Operator?**
 1. Learn **[[Control Station Interface|Control-Station-Interface]]**
@@ -159,13 +173,3 @@ Quality assurance and testing procedures
    <em>Check out our <a href="https://hyperloopupv.com">website</a> for more information about our team</em>
 </p>
 
-2. Communication Protocols
-- [2.1 Binary Protocol Specification](https://github.com/HyperloopUPV-H8/software/wiki/Binary-Protocol-Specification)
-- [2.2 WebSocket API Specification](https://github.com/HyperloopUPV-H8/software/wiki/WebSocket-API-Specification)
-- [2.3 Message Structure Reference](https://github.com/HyperloopUPV-H8/software/wiki/Message-Structure-Reference)
-- [2.4 ADJ Configuration Format](https://github.com/HyperloopUPV-H8/software/wiki/ADJ-Configuration-Format)
-
-3. Network Infrastructure
-- [3.1 NAP documentation](https://github.com/HyperloopUPV-H8/software/wiki/NAP-documentation)
-- [3.2 Raspberry Pi documentation](https://github.com/HyperloopUPV-H8/software/wiki/Raspberry-Pi-documentation)
-- [3.3 Switch documentation](https://github.com/HyperloopUPV-H8/software/wiki/Switch-documentation)
