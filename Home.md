@@ -13,6 +13,7 @@
 
 The **Hyperloop UPV Control Station** is a cutting-edge, real-time monitoring and control system designed for safe and efficient operation of hyperloop pods. This wiki provides comprehensive documentation for developers, operators, network engineers, and contributors.
 
+<<<<<<< HEAD
 ### System Overview
 - **Backend**: High-performance Go server for real-time data processing
 - **Frontend**: Modern React/TypeScript applications for monitoring and control
@@ -144,7 +145,7 @@ Quality assurance and testing procedures
   - Added comprehensive test coverage
 - 🚀 **Cross-Platform Development** - Enhanced Windows support
   - Added PowerShell development scripts
-  - Created Windows batch file alternatives  
+  - Created Windows batch file alternatives
   - Unified cross-platform development experience
 - 📚 **Professional Documentation** - Complete wiki overhaul
   - Reorganized documentation structure
@@ -158,3 +159,14 @@ Quality assurance and testing procedures
    <strong>🚄 Hyperloop UPV - Racing toward the future of transportation</strong><br>
    <em>Check out our <a href="https://hyperloopupv.com">website</a> for more information about our team</em>
 </p>
+
+2. Communication Protocols
+- [2.1 Binary Protocol Specification](https://github.com/HyperloopUPV-H8/software/wiki/Binary-Protocol-Specification)
+- [2.2 WebSocket API Specification](https://github.com/HyperloopUPV-H8/software/wiki/WebSocket-API-Specification)
+- [2.3 Message Structure Reference](https://github.com/HyperloopUPV-H8/software/wiki/Message-Structure-Reference)
+- [2.4 ADJ Configuration Format](https://github.com/HyperloopUPV-H8/software/wiki/ADJ-Configuration-Format)
+
+3. Network Infrastructure
+- [3.1 NAP documentation](https://github.com/HyperloopUPV-H8/software/wiki/NAP-documentation)
+- [3.2 Raspberry Pi documentation](https://github.com/HyperloopUPV-H8/software/wiki/Raspberry-Pi-documentation)
+- [3.3 Switch documentation](https://github.com/HyperloopUPV-H8/software/wiki/Switch-documentation)
